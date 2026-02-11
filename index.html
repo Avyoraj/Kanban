@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="board-header">
+    <h1>My Kanban Board</h1>
+    <button id="clear-all-btn" class="clear-btn" aria-label="Clear all tasks from the board">
+        🗑️ Clear All
+    </button>
+</header>
+
+<div class="board" role="region" aria-label="Kanban task board">
+
+    <div class="column" id="todo" role="list" aria-label="To Do column">
+        <div class="column-header">
+            <h3>To Do</h3>
+            <span class="task-count" aria-live="polite">0</span>
+        </div>
+        <div class="task-list" role="listbox" aria-label="To Do tasks">
+            <p class="empty-msg">No tasks yet</p>
+        </div>
+        <button class="add-btn" aria-label="Add a new task to To Do column">+ Add Task</button>
+    </div>
+
+    <div class="column" id="doing" role="list" aria-label="In Progress column">
+        <div class="column-header">
+            <h3>In Progress</h3>
+            <span class="task-count" aria-live="polite">0</span>
+        </div>
+        <div class="task-list" role="listbox" aria-label="In Progress tasks">
+            <p class="empty-msg">No tasks yet</p>
+        </div>
+        <button class="add-btn" aria-label="Add a new task to In Progress column">+ Add Task</button>
+    </div>
+
+    <div class="column" id="done" role="list" aria-label="Done column">
+        <div class="column-header">
+            <h3>Done</h3>
+            <span class="task-count" aria-live="polite">0</span>
+        </div>
+        <div class="task-list" role="listbox" aria-label="Done tasks">
+            <p class="empty-msg">No tasks yet</p>
+        </div>
+        <button class="add-btn" aria-label="Add a new task to Done column">+ Add Task</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
